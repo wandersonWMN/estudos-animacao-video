@@ -14,6 +14,10 @@ Projetos gratuitos e de código aberto separados para estudo, com ferramentas de
 - SVG.js — https://github.com/svgdotjs/svg.js — gráficos animados no navegador, para desenhos vetoriais que se movem na web.
 - Natron — https://github.com/NatronGitHub/Natron — composição de vídeo estilo After Effects, baseada em nós.
 
+## Novidades salvas em 19/12/2026
+
+- Cinetic — https://github.com/Leonxlnx/cinetic — skill gratuita e de código aberto (MIT), em alta no GitHub Trending de hoje, para criar vídeos de lançamento, demonstração de produto e explicativos com motion design a partir de código: você passa um roteiro/briefing para um agente de IA de programação (Claude Code ou Codex), ele monta o roteiro, anima, corta no ritmo da música, confere a exportação e entrega o filme junto com o código para alterar depois. Útil para estudar vídeo/animação com IA de forma editável, em vez de vídeo fechado. Atenção: por enquanto é só para estudar, sem instalar; para usar de verdade precisa de um agente de programação (que pode exigir conta/plano) e, na renderização local, Python 3.10+ e FFmpeg; as músicas do catálogo de sons têm licenças próprias — conferir e creditar cada uma antes de publicar qualquer vídeo.
+
 ## Por onde começar
 - Desenho animado: comece pelo Pencil2D, para desenhar quadro a quadro à mão, ou pelo Synfig Studio, para animar personagens com esqueleto.
 - Motion graphics: use o Friction, para animações gráficas em vetor.
