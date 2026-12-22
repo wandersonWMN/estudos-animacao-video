@@ -18,6 +18,16 @@ Projetos gratuitos e de código aberto separados para estudo, com ferramentas de
 
 - Cinetic — https://github.com/Leonxlnx/cinetic — skill gratuita e de código aberto (MIT), em alta no GitHub Trending de hoje, para criar vídeos de lançamento, demonstração de produto e explicativos com motion design a partir de código: você passa um roteiro/briefing para um agente de IA de programação (Claude Code ou Codex), ele monta o roteiro, anima, corta no ritmo da música, confere a exportação e entrega o filme junto com o código para alterar depois. Útil para estudar vídeo/animação com IA de forma editável, em vez de vídeo fechado. Atenção: por enquanto é só para estudar, sem instalar; para usar de verdade precisa de um agente de programação (que pode exigir conta/plano) e, na renderização local, Python 3.10+ e FFmpeg; as músicas do catálogo de sons têm licenças próprias — conferir e creditar cada uma antes de publicar qualquer vídeo.
 
+## Novidades salvas em 22/12/2026
+
+### Motion Skills — skills de vídeo e animação com IA
+
+- Link: https://github.com/iart-ai/motion-skills
+- O que é: coleção gratuita e de código aberto (licença MIT, cerca de 3.533 estrelas na checagem de 22/12/2026) com 10 skills principais neste repositório e mais de 56 skills em 19 pacotes, que ensinam um agente de IA de programação a fazer motion graphics, animação e vídeo a partir de código.
+- Para que serve estudar: vídeo explicativo com roteiro e narração, gráfico animado a partir de números/CSV (útil para apresentar dados de produção), infográfico animado, vídeo para TikTok/Reels/Shorts, letreiros (lower thirds) e animação em Remotion/canvas, tudo editável depois porque nasce em código, não em vídeo fechado.
+- Por que é útil: junta duas áreas de estudo, IA/skills e vídeo/animação, e complementa o Cinetic salvo em 19/12/2026 com skills prontas por tipo de vídeo, incluindo gráfico animado para apresentação de resultados.
+- Ressalvas: por enquanto é só para estudar, sem instalar. Para usar de verdade precisa de um agente de programação (Claude Code, Codex, Cursor, Gemini CLI etc.), que pode exigir conta, plano ou chave de API com custo; filmes só em código não pedem chave, mas narração/imagens opcionais (ElevenLabs/Gemini) podem custar. O serviço online iArt e o MCP remoto fazem parte de planos pagos (Pro/Ultra/Max): não criar conta nem assinar nada sem aprovação. Renderizar vídeo no notebook pode pesar; testar só com Davi guiando, em casa.
+
 ## Por onde começar
 - Desenho animado: comece pelo Pencil2D, para desenhar quadro a quadro à mão, ou pelo Synfig Studio, para animar personagens com esqueleto.
 - Motion graphics: use o Friction, para animações gráficas em vetor.
