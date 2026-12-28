@@ -35,3 +35,12 @@ Projetos gratuitos e de código aberto separados para estudo, com ferramentas de
 
 ## Anotações
 Espaço para registrar aprendizados, testes e ideias de projetos.
+
+
+## Novidades salvas em 28/12/2026
+
+### OpenMontage — estúdio de vídeo com agente de IA
+- Projeto: https://github.com/OpenMontageInc/OpenMontage (licença AGPL-3.0, em alta no GitHub)
+- O que é: sistema gratuito e de código aberto que transforma um assistente de programação com IA em uma equipe de produção de vídeo: pesquisa, roteiro, plano de cenas, imagens/áudio, edição e renderização final, com aprovação humana em cada etapa. Tem linhas prontas para vídeo explicativo animado, animação, cortes curtos a partir de vídeo longo, dublagem/tradução e vídeo de demonstração.
+- Por que pode ser útil: estudar como montar vídeos explicativos de conceitos de produção, qualidade e projetos, e reaproveitar ideias de roteiro, cenas e legendas — sempre com conteúdo fictício ou próprio.
+- Ressalvas: só estudar por enquanto, nada foi instalado. Precisa de Python 3.10+, FFmpeg, Node.js e um assistente de programação com IA, que pode exigir conta, plano ou chave com custo. Dá para começar sem chaves pagas (narração local gratuita e arquivos livres), mas serviços opcionais de imagem, vídeo, voz e música podem custar por vídeo. Renderizar pode pesar no notebook. Conferir a licença de cada imagem, música e vídeo usado. Nunca usar dado, foto ou documento interno da empresa. Se um dia for oferecido como serviço a outras pessoas, a licença AGPL-3.0 exige publicar o código-fonte correspondente.
