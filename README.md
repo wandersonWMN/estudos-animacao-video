@@ -44,3 +44,13 @@ Espaço para registrar aprendizados, testes e ideias de projetos.
 - O que é: sistema gratuito e de código aberto que transforma um assistente de programação com IA em uma equipe de produção de vídeo: pesquisa, roteiro, plano de cenas, imagens/áudio, edição e renderização final, com aprovação humana em cada etapa. Tem linhas prontas para vídeo explicativo animado, animação, cortes curtos a partir de vídeo longo, dublagem/tradução e vídeo de demonstração.
 - Por que pode ser útil: estudar como montar vídeos explicativos de conceitos de produção, qualidade e projetos, e reaproveitar ideias de roteiro, cenas e legendas — sempre com conteúdo fictício ou próprio.
 - Ressalvas: só estudar por enquanto, nada foi instalado. Precisa de Python 3.10+, FFmpeg, Node.js e um assistente de programação com IA, que pode exigir conta, plano ou chave com custo. Dá para começar sem chaves pagas (narração local gratuita e arquivos livres), mas serviços opcionais de imagem, vídeo, voz e música podem custar por vídeo. Renderizar pode pesar no notebook. Conferir a licença de cada imagem, música e vídeo usado. Nunca usar dado, foto ou documento interno da empresa. Se um dia for oferecido como serviço a outras pessoas, a licença AGPL-3.0 exige publicar o código-fonte correspondente.
+
+
+## Novidades salvas em 30/12/2026
+
+### VoxCPM — narração em português com IA para vídeos
+
+- Projeto: https://github.com/OpenBMB/VoxCPM (licença Apache-2.0, código e pesos do modelo gratuitos, em alta no GitHub Trending de 30/12/2026)
+- O que é: sistema gratuito e de código aberto que transforma texto em voz (TTS). A versão VoxCPM2 fala 30 idiomas, incluindo português, cria uma voz nova a partir de uma descrição em texto (idade, tom, emoção, ritmo) e gera áudio de alta qualidade (48 kHz), sem precisar de serviço pago de narração.
+- Por que pode ser útil: gerar a narração em português de vídeos explicativos de estudo (por exemplo, conceitos de produção, qualidade e projetos) combinando com as ferramentas de vídeo já salvas aqui, como Cinetic, Motion Skills e OpenMontage — sempre com conteúdo fictício ou próprio.
+- Ressalvas: só estudar por enquanto, nada foi instalado. Para rodar no computador pede Python e PyTorch e funciona bem melhor com placa de vídeo NVIDIA (CUDA); no notebook pode pesar ou ficar muito lento, então o caminho de teste é a demonstração online do projeto, sem instalar. A clonagem de voz só deve ser usada com a própria voz ou com autorização da pessoa, nunca para se passar por outra pessoa, e o ideal é avisar que a voz foi gerada por IA. Nunca usar dado, foto ou documento interno da empresa.
